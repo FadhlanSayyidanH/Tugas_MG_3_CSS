@@ -1,0 +1,24 @@
+h1, h2, p{
+    font-family: sans-serif; /*pemilihan font teks*/
+}
+h1, h2{
+    color: blue; /*pemilihan warna teks*/
+}
+p{
+    margin: auto;
+}
+.gallery{
+    display: flex; /*item pada class gallery akan tampil secara terurut horizontal*/
+    gap: 20px; /*gap antar item*/
+}
+.gallery img{
+    width: 30vw; /*menggunakan lebar layar berapa persen*/
+    border-radius: 10px; /*radius border lengkung*/
+}
+body{
+    display: block; /*item pada body akan tampil terurut menurun*/
+    justify-content: center; /*item akan muncul di tengah*/
+    justify-items: center;
+    background-color: gold; /*background body*/
+    text-align: center; /*seluruh teks muncul center*/
+}
